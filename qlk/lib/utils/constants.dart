@@ -4,7 +4,7 @@ class Constants {
   // ============================================================
   
   // IP komputer Anda: 192.168.1.20
-  static const String baseUrl = 'http://192.168.1.20/flutter_api2';
+  static const String baseUrl = 'http://192.168.1.9/flutter_api2';
   
   // Untuk emulator Android (aktifkan jika pakai emulator):
   // static const String baseUrl = 'http://10.0.2.2/flutter_api2';
